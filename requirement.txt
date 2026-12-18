@@ -1,0 +1,9 @@
+phidata
+python-dotenv
+OpenBBTools
+packaging
+duckduckgo-search 
+fastapi
+unicorn
+google-generativeai
+openai
