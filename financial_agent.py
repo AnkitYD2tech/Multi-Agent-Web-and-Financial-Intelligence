@@ -8,7 +8,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
-os.environ["NVIDIA_API_KEY"] = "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"
+os.environ["NVIDIA_API_KEY"] = "Paste Your API KEY Here "
 
 
 web_search_agent = Agent(
